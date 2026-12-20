@@ -10,6 +10,8 @@
   --accent: #b4532a;
   --accent-hover: #96411e;
   --border: #d8cebc;
+  --font-dm-sans: "DM Sans";
+  --font-fraunces: "Fraunces";
 }
 
 @theme inline {
