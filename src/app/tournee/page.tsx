@@ -33,7 +33,6 @@ export default function TourneePage() {
             Tournée hebdomadaire
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#d3cbc0] tabular-nums">
-            Plages générales (fiche officielle Eatbu) :{" "}
             <strong className="text-white">{BUSINESS.generalHours.lunch}</strong>{" "}
             le midi et{" "}
             <strong className="text-white">
@@ -48,17 +47,15 @@ export default function TourneePage() {
               aria-hidden="true"
             />
             <p className="leading-relaxed">
-              <strong className="text-white">
-                Tournée susceptible d&apos;évoluer :
-              </strong>{" "}
-              appelez le{" "}
+              Certains emplacements tournent 1 semaine sur 2 : un doute avant de
+              passer ? Appelez le{" "}
               <a
                 href={BUSINESS.phoneHref}
                 className="font-semibold text-accent underline underline-offset-2 tabular-nums"
               >
                 {BUSINESS.phoneDisplay}
               </a>{" "}
-              ou vérifiez{" "}
+              ou passez voir{" "}
               <a
                 href={BUSINESS.facebookUrl}
                 target="_blank"
@@ -66,9 +63,8 @@ export default function TourneePage() {
                 className="font-semibold text-accent underline underline-offset-2"
               >
                 notre page Facebook
-              </a>{" "}
-              avant de vous déplacer (emplacements en alternance 1 semaine sur
-              2).
+              </a>
+              .
             </p>
           </div>
         </div>
