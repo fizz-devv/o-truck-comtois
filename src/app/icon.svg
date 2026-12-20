@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect
+    x="20"
+    y="2.5"
+    width="24.75"
+    height="24.75"
+    rx="4"
+    transform="rotate(45 20 2.5)"
+    fill="#141210"
+    stroke="#E5A92A"
+    strokeWidth="2.5"
+  />
+  <path
+    d="M20 10C20 10 25 14.8 25 19.2C25 22.3 22.7 24.4 20 24.4C17.3 24.4 15 22.3 15 19.2C15 17.2 16 15.6 17.2 14.2C17.2 15.8 18 16.8 18.7 17C18.4 14.5 19.2 12.1 20 10Z"
+    fill="#E5A92A"
+  />
+</svg>

@@ -157,7 +157,7 @@ export default function PrivatisationPage() {
       </section>
 
       {/* BANDE 3 — SABLE : COORDONNÉES & PAIEMENTS */}
-      <section id="contact" className="bg-sand">
+      <section id="contact" className="scroll-mt-24 bg-sand">
         <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 sm:px-6 md:grid-cols-12">
           <div className="rounded-lg border border-line bg-card p-6 md:col-span-7">
             <h2 className="font-display text-2xl font-semibold text-ink">

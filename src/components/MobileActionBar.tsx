@@ -23,7 +23,7 @@ export function MobileActionBar() {
           className="flex flex-col items-center justify-center gap-0.5 rounded-md border border-line-dark bg-ink-soft px-2 py-2 text-xs font-semibold text-[#f7f4ee] transition-colors active:border-accent"
         >
           <MapPin className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-          <span className="truncate">Y aller</span>
+          <span className="truncate">Tournée</span>
         </Link>
 
         <Link

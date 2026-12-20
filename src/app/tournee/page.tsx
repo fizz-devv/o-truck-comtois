@@ -75,7 +75,10 @@ export default function TourneePage() {
       </section>
 
       {/* BANDE 2 — CRÈME : EMPLACEMENTS */}
-      <section id="emplacements" className="border-b border-line bg-cream">
+      <section
+        id="emplacements"
+        className="scroll-mt-24 border-b border-line bg-cream"
+      >
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <div className="grid gap-5 md:grid-cols-2">
             {TOURNEE_DAYS.map((dayItem) => (

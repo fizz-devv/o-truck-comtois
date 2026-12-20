@@ -105,7 +105,10 @@ export default function HomePage() {
       </section>
 
       {/* BANDE 2 — CRÈME : TOURNÉE */}
-      <section id="emplacements" className="border-b border-line bg-cream">
+      <section
+        id="emplacements"
+        className="scroll-mt-24 border-b border-line bg-cream"
+      >
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
