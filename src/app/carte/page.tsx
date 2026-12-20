@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Info, Leaf, Wheat } from "lucide-react";
+import { Leaf, Wheat } from "lucide-react";
 import {
   BOISSONS,
   BURGERS,
@@ -36,13 +36,6 @@ export default function CartePage() {
               Pain de boulanger, viande 100 % comtoise et fromages de nos
               fruitières du Doubs.
             </p>
-            <div className="mt-5 inline-flex items-start gap-2 rounded-md border border-line-dark bg-ink-soft px-3.5 py-2.5 text-xs text-[#c7beb1]">
-              <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-              <span>
-                Tarifs issus de la carte officielle Eatbu — susceptibles de
-                mise à jour.
-              </span>
-            </div>
           </div>
 
           <div className="grid grid-cols-3 gap-2.5 md:col-span-5">
