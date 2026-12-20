@@ -12,7 +12,7 @@ export const BUSINESS = {
   foundedYear: "2018",
   founders: "Julien Angot & Manon Dromard",
   phoneDisplay: "07 71 45 48 46",
-  phoneHref: "tel:+33771454846",
+  phoneHref: "tel:0771454846",
   email: "otruckcomtois@gmail.com",
   emailHref: "mailto:otruckcomtois@gmail.com",
   address: {

@@ -1,15 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --bg-cream: #f7f3eb;
-  --bg-sand: #efe8da;
-  --bg-card: #fcfaf5;
-  --ink: #1d2b23;
-  --ink-deep: #141f19;
-  --ink-muted: #4a5a50;
-  --accent: #b4532a;
-  --accent-hover: #96411e;
-  --border: #d8cebc;
+  --bg-cream: #f7f4ee;
+  --bg-sand: #efeae0;
+  --bg-card: #ffffff;
+  --ink: #141210;
+  --ink-soft: #1d1a16;
+  --ink-muted: #524b42;
+  --accent: #e5a92a;
+  --accent-hover: #c98a1a;
+  --accent-ink: #8f5f0a;
+  --border: #ddd5c7;
+  --border-dark: #2e2924;
   --font-dm-sans: "DM Sans";
   --font-fraunces: "Fraunces";
 }
@@ -19,11 +21,13 @@
   --color-sand: var(--bg-sand);
   --color-card: var(--bg-card);
   --color-ink: var(--ink);
-  --color-ink-deep: var(--ink-deep);
+  --color-ink-soft: var(--ink-soft);
   --color-ink-muted: var(--ink-muted);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
   --color-line: var(--border);
+  --color-line-dark: var(--border-dark);
   --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
   --font-display: var(--font-fraunces), Georgia, serif;
 }
@@ -44,5 +48,5 @@ body {
 
 ::selection {
   background-color: var(--accent);
-  color: #fffaf3;
+  color: var(--ink);
 }
